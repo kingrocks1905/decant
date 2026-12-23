@@ -1,0 +1,15 @@
+# Pinned to the versions in ekhadley/subliminal_learning uv.lock (the code that produced the paper).
+torch==2.11.0
+transformers==5.3.0
+peft==0.18.1
+accelerate==1.13.0
+datasets==4.8.4
+numpy
+huggingface_hub
+# TRL is installed by jobs/setup_env.sh (Hadley's fork at the locked commit, with fallbacks):
+#   https://github.com/ekhadley/trl/archive/49b62e304c21655cdde998b05a2b4d412bb6b26b.zip
+# The fork's only change vs upstream is continue_final_message handling in SFT tokenisation;
+# finetune.py pre-tokenises identically itself, so the upstream fallback gives the same training data.
+# For tables/plots from results/all_runs.csv (not needed by the pipeline itself)
+pandas
+matplotlib

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.before-*
+logs/
+storage/
+.env
+*.safetensors
+wandb/
