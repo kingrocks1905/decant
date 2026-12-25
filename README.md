@@ -4,7 +4,7 @@
 
 <p align="center">
 <b>Kingshuk Gupta</b>, <b>Varun Gumma</b>, <b>Navonil Majumder</b>, <b>Soujanya Poria</b><br>
-School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore<br>
+<a href="https://declare-lab.github.io/">DeCLaRe Lab</a>, Nanyang Technological University, Singapore<br>
 Correspondence: Kingshuk Gupta
 </p>
 
