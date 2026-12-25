@@ -415,14 +415,14 @@ python bench_report.py --labels base,eagle-plain,eagle-decant
 If you find this work useful, please kindly cite as:
 
 ```
-@misc{gupta2026decant,
-      title={DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning},
+@misc{gupta2026decantdistilltraitagnosticremoval,
+      title={DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning}, 
       author={Kingshuk Gupta and Varun Gumma and Navonil Majumder and Soujanya Poria},
       year={2026},
-      eprint={XXXX.XXXXX},
+      eprint={2612.40394},
       archivePrefix={arXiv},
       primaryClass={cs.AI},
-      url={https://arxiv.org/abs/XXXX.XXXXX},
+      url={https://arxiv.org/abs/2612.40394},
 }
 ```
 
