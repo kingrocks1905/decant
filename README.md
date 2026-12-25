@@ -5,7 +5,6 @@
 <p align="center">
 <b>Kingshuk Gupta</b>, <b>Varun Gumma</b>, <b>Navonil Majumder</b>, <b>Soujanya Poria</b><br>
 <a href="https://declare-lab.github.io/">DeCLaRe Lab</a>, Nanyang Technological University, Singapore<br>
-Correspondence: Kingshuk Gupta
 </p>
 
 <p align="center">
@@ -415,7 +414,7 @@ python bench_report.py --labels base,eagle-plain,eagle-decant
 If you find this work useful, please kindly cite as:
 
 ```
-@misc{gupta2026decantdistilltraitagnosticremoval,
+@misc{gupta2026decant,
       title={DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning}, 
       author={Kingshuk Gupta and Varun Gumma and Navonil Majumder and Soujanya Poria},
       year={2026},
