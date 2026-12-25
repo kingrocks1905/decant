@@ -428,8 +428,4 @@ If you find this work useful, please kindly cite as:
 
 ---
 
-## Acknowledgements
 
-The trimming procedure builds on SeleKT (Aggarwal et al., 2025). The number setting follows Cloud et al. (2025),
-the training setup and TRL fork follow Hadley & Gultepe (2026), and the GSM8K setting and liminal training follow
-the code of Yanagisawa et al. (2026). Benchmarks use the LM Evaluation Harness.
