@@ -421,7 +421,7 @@ If you find this work useful, please kindly cite as:
       year={2026},
       eprint={XXXX.XXXXX},
       archivePrefix={arXiv},
-      primaryClass={cs.LG},
+      primaryClass={cs.AI},
       url={https://arxiv.org/abs/XXXX.XXXXX},
 }
 ```
